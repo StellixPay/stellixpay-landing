@@ -20,7 +20,7 @@ const StandOutSection = () => {
           Why We Stand Out
         </h2>
         <p className="text-sm md:text-base leading-6 md:leading-7 mt-3">
-          Start collecting payments effortlessly with PayStell. Simplify your
+          Start collecting payments effortlessly with StellixPay. Simplify your
           process, skip the hassle, and focus on what matters most—growing your
           business.
         </p>

@@ -16,13 +16,13 @@ const Hero = () => {
 						<span className="text-white">Transform the way you accept payments</span>
 						<span className="text-primary">—secure, fast, and reliable</span>
 						{" "}
-						<span className="text-white">with PayStell</span>
+						<span className="text-white">with StellixPay</span>
 						<span className="inline-block animate-pulse">💫</span>
 					</h1>
 
 					<p className="mt-6 text-lg leading-8 text-white">
 						Easily accept payments reduce transaction cost, and expand your business
-						globally with PayStell's fast, secure payment solutions.
+						globally with StellixPay's fast, secure payment solutions.
 					</p>
 
 					<div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
