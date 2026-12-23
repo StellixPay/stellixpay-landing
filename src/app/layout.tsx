@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { cn } from "@/lib/utils";
 import { Inter } from "next/font/google";
 import "@/app/globals.css";
@@ -7,10 +8,28 @@ import Header from "@/components/layout/Header";
 
 const inter = Inter({ subsets: ["latin"] });
 
-export const metadata = {
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://stellixpay.com";
+const siteDescription =
+	"Transform the way you accept payments—secure, fast, and reliable with StellixPay 💫";
+
+export const metadata: Metadata = {
+	metadataBase: new URL(siteUrl),
 	title: "StellixPay - Secure Payments for LATAM",
-	description:
-		"Transform the way you accept payments—secure, fast, and reliable with StellixPay 💫",
+	description: siteDescription,
+	openGraph: {
+		type: "website",
+		url: siteUrl,
+		siteName: "StellixPay",
+		title: "StellixPay - Secure Payments for LATAM",
+		description: siteDescription,
+		images: [{ url: "/logoStellixPay.svg", alt: "StellixPay" }],
+	},
+	twitter: {
+		card: "summary_large_image",
+		title: "StellixPay - Secure Payments for LATAM",
+		description: siteDescription,
+		images: ["/logoStellixPay.svg"],
+	},
 };
 
 export default function RootLayout({
