@@ -9,8 +9,8 @@ const ChooseUs = () => {
                         <h2 className="text-lg font-bold text-primary mr-3">BENEFITS</h2>
                         <Image src="/star.svg" width={28} height={28} alt="star" />
                     </Badge>
-                    <p className="mx-auto mt-2 max-w-lg text-balance text-center text-4xl font-semibold tracking-tight text-gray-950 sm:text-5xl">Why Choose Paystell?</p>
-                    <p className="mt-8 text-pretty text-center text-lg font-medium text-gray-500 sm:text-xl/8">Say Start collecting payments effortlessly with PayStell. Simplify your process, skip the hassle, and focus on what matters most—growing your business</p>
+                    <p className="mx-auto mt-2 max-w-lg text-balance text-center text-4xl font-semibold tracking-tight text-gray-950 sm:text-5xl">Why Choose StellixPay?</p>
+                    <p className="mt-8 text-pretty text-center text-lg font-medium text-gray-500 sm:text-xl/8">Say Start collecting payments effortlessly with StellixPay. Simplify your process, skip the hassle, and focus on what matters most—growing your business</p>
                 </div>
 
                 <div className="mt-10 grid gap-4 sm:mt-16 lg:grid-cols-3 lg:grid-rows-2">
