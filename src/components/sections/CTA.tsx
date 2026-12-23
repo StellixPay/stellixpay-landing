@@ -9,7 +9,7 @@ const CTA = () => {
 						Ready to transform your payment experience?
 					</h2>
 					<p className="mt-4 text-lg text-primary-foreground/90">
-						Join thousands of businesses in LATAM using PayStell to power their
+						Join thousands of businesses in LATAM using StellixPay to power their
 						payments.
 					</p>
 					<div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">

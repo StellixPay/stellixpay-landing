@@ -9,7 +9,7 @@ const testimonials: Testimonial[] = [
   {
     image: "/person-sample.svg",
     quote:
-      "As a small business owner, PayStell has been a game-changer. Setting up was effortless, and the payment links make it so simple for my customers to pay. Plus, the low fees help me save money on every transaction. It's the perfect solution for my growing business!",
+      "As a small business owner, StellixPay has been a game-changer. Setting up was effortless, and the payment links make it so simple for my customers to pay. Plus, the low fees help me save money on every transaction. It's the perfect solution for my growing business!",
     author: "Alex J",
     role: "Owner of Crafty Creations",
   },
@@ -52,7 +52,7 @@ const Testimonials = () => {
             What people say
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Hear what our users have to say about PayStell.
+            Hear what our users have to say about StellixPay.
           </p>
           <div className="relative mt-12 w-full mx-auto min-h-[700px] sm:min-h-[500px] md:min-h-[410px]">
             <div className="relative flex justify-center">

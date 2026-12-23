@@ -8,9 +8,9 @@ import Header from "@/components/layout/Header";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-	title: "PayStell - Secure Payments for LATAM",
+	title: "StellixPay - Secure Payments for LATAM",
 	description:
-		"Transform the way you accept payments—secure, fast, and reliable with PayStell 💫",
+		"Transform the way you accept payments—secure, fast, and reliable with StellixPay 💫",
 };
 
 export default function RootLayout({

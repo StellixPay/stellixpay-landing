@@ -24,7 +24,7 @@ const Header = () => {
 				<Link href="/" className="flex items-center">
 					<Image
 						src="/logo.svg"
-						alt="PayStell Logo"
+						alt="StellixPay Logo"
 						width={120}
 						height={30}
 						priority

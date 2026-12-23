@@ -10,8 +10,8 @@ const Footer = () => {
 						{/* Logo */}
 						<Link href="/" className="mb-4">
 							<Image
-								src="/logoPayStell.svg"
-								alt="PayStell Logo"
+								src="/logoStellixPay.svg"
+								alt="StellixPay Logo"
 								width={120}
 								height={30}
 								priority
@@ -19,28 +19,28 @@ const Footer = () => {
 						</Link>
 						{/* Social Media */}
 						<div className="flex gap-4">
-							<Link target="_blank" href="https://www.facebook.com/paystell">
+							<Link target="_blank" href="https://www.facebook.com/stellixpay">
 								<Image
 									src="/facebook.svg"
-									alt="Facebook PayStell"
+									alt="Facebook StellixPay"
 									width={40}
 									height={40}
 									priority
 								/>
 							</Link>
-							<Link target="_blank" href="https://x.com/paystell">
+							<Link target="_blank" href="https://x.com/stellixpay">
 								<Image
 									src="/x.svg"
-									alt="X PayStell"
+									alt="X StellixPay"
 									width={40}
 									height={40}
 									priority
 								/>
 							</Link>
-							<Link target="_blank" href="https://www.instagram.com/paystell/">
+							<Link target="_blank" href="https://www.instagram.com/stellixpay/">
 								<Image
 									src="/instagram.svg"
-									alt="Instagram PayStell"
+									alt="Instagram StellixPay"
 									width={40}
 									height={40}
 									priority
@@ -148,7 +148,7 @@ const Footer = () => {
 			</div>
 			<div className="container py-6 border-t">
 				<p className="text-sm text-muted-foreground text-center">
-					Copyright © {new Date().getFullYear()} paystell.com
+					Copyright © {new Date().getFullYear()} stellixpay.com
 				</p>
 				<br />
 				<br />

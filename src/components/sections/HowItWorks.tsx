@@ -24,7 +24,7 @@ const steps = [
           <div className="w-full mb-2">
             <input
               type="text"
-              value="https://link.paystell.com/11aa22"
+              value="https://link.stellixpay.com/11aa22"
               readOnly
               className="w-full p-2 text-xs border rounded-lg"
             />
@@ -42,7 +42,7 @@ const steps = [
           <div className="w-full mb-2">
             <input
               type="text"
-              value={`<script src="https://integrate.paystell.com/"`}
+              value={`<script src="https://integrate.stellixpay.com/"`}
               readOnly
               className="w-full p-2 text-xs border rounded-lg"
             />

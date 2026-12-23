@@ -1,14 +1,14 @@
 # Project Overview
 
-The PayStell 💫 marketing landing page serves as a key platform to introduce **PayStell**, a payment solution powered by the Stellar blockchain. Designed with a focus on the LATAM market, PayStell aims to provide small businesses with a secure, fast, and cost-effective payment system. 
+The StellixPay 💫 marketing landing page serves as a key platform to introduce **StellixPay**, a payment solution powered by the Stellar blockchain. Designed with a focus on the LATAM market, StellixPay aims to provide small businesses with a secure, fast, and cost-effective payment system. 
 
-The primary goal of this landing page is to invite small businesses to adopt PayStell as a payment method in their stores. Each business will have access to a customized payment gateway with its own branding, allowing them to define transaction amounts and accept payments in their local currency equivalent. By emphasizing professionalism, security, and innovation, the landing page seeks to position PayStell as the preferred choice for LATAM merchants, fostering trust and driving adoption.
+The primary goal of this landing page is to invite small businesses to adopt StellixPay as a payment method in their stores. Each business will have access to a customized payment gateway with its own branding, allowing them to define transaction amounts and accept payments in their local currency equivalent. By emphasizing professionalism, security, and innovation, the landing page seeks to position StellixPay as the preferred choice for LATAM merchants, fostering trust and driving adoption.
 
 # Core Functionalities
 
 1. **Hero Section**:
-   - A professional and visually captivating introduction to PayStell with the tagline: 
-     **"Transform the way you accept payments—secure, fast, and reliable with PayStell 💫."**
+   - A professional and visually captivating introduction to StellixPay with the tagline: 
+     **"Transform the way you accept payments—secure, fast, and reliable with StellixPay 💫."**
    - A call-to-action (CTA) encouraging visitors to:
      - "Get Started"
      - "Learn More"
@@ -26,7 +26,7 @@ The primary goal of this landing page is to invite small businesses to adopt Pay
 3. **How It Works Section**:
    - Highlight a 3-step onboarding process:
      - **Step 1**: Register and set up a customized gateway with your branding.
-     - **Step 2**: Integrate PayStell with your store and set payment parameters.
+     - **Step 2**: Integrate StellixPay with your store and set payment parameters.
      - **Step 3**: Accept payments in local currency via Stellar-powered transactions.
 
 4. **Benefits Section**:
@@ -52,9 +52,9 @@ The primary goal of this landing page is to invite small businesses to adopt Pay
 # Documentation
 
 The landing page will include links to:
-- **Merchant Onboarding Guide**: A step-by-step walkthrough for setting up and integrating PayStell.
+- **Merchant Onboarding Guide**: A step-by-step walkthrough for setting up and integrating StellixPay.
 - **API Documentation**: Technical guides for developers to integrate custom features.
-- **FAQ Section**: Answering common questions about blockchain, Stellar, and PayStell.
+- **FAQ Section**: Answering common questions about blockchain, Stellar, and StellixPay.
 
 Additionally, a Markdown file with instructions to run the landing page will be provided in the project's repository.
 
@@ -142,4 +142,4 @@ Additionally, a Markdown file with instructions to run the landing page will be 
 
 # Goal
 
-The landing page aims to establish trust and innovation while inviting small businesses in LATAM to adopt PayStell as their payment gateway. Each business will have a customized and branded payment gateway, enabling transactions in local currencies and fostering a seamless payment experience.
+The landing page aims to establish trust and innovation while inviting small businesses in LATAM to adopt StellixPay as their payment gateway. Each business will have a customized and branded payment gateway, enabling transactions in local currencies and fostering a seamless payment experience.
